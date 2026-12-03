@@ -1,41 +1,48 @@
-﻿site_name: ShivaOps AI | Projects & Portfolio
-site_description: Hands-on projects in Oracle development, DevOps, AI-assisted applications and automation
+site_name: ShivaOps AI | Projects & Portfolio
+site_description: Oracle enterprise development, AI-assisted innovation and practical
+  learning
 site_author: ShivaOps AI
 site_url: https://shivaops.github.io/
 repo_url: https://github.com/shivaops/shivaops.github.io
 repo_name: ShivaOps GitHub
-
 theme:
   name: material
-  logo: assets/logo-mark.svg
-  favicon: assets/logo-mark.svg
+  logo: assets/images/shivaops-photo.webp
+  favicon: assets/favicon.png
   palette:
     scheme: default
     primary: white
     accent: blue
   features:
-    - navigation.tabs
-    - navigation.top
-
+  - navigation.tabs
+  - navigation.top
 plugins: []
-
 markdown_extensions:
-  - attr_list
-  - md_in_html
-  - pymdownx.superfences
-
+- attr_list
+- md_in_html
+- pymdownx.superfences
 extra_css:
-  - assets/custom.css
-
+- assets/custom.css
 nav:
-  - Home: index.md
-  - About Me: about.md
-
+- Home: index.md
+- About Me: about.md
 extra:
   social:
-    - icon: fontawesome/brands/github
-      link: https://github.com/shivaops
-    - icon: fontawesome/brands/youtube
-      link: https://www.youtube.com/@ShivaOps-AI
-    - icon: fontawesome/brands/linkedin
-      link: https://www.linkedin.com/in/shivaops/
+  - icon: fontawesome/brands/youtube
+    link: https://www.youtube.com/@ShivaOps-AI
+    name: YouTube
+  - icon: fontawesome/brands/whatsapp
+    link: https://whatsapp.com/channel/0029Vb9VflGFi8xVI8TMNF0A
+    name: WhatsApp
+  - icon: fontawesome/brands/linkedin
+    link: https://www.linkedin.com/in/shivaops/
+    name: LinkedIn
+  - icon: fontawesome/brands/facebook
+    link: https://www.facebook.com/shiva.naik.9655/
+    name: Facebook
+  - icon: fontawesome/brands/instagram
+    link: https://www.instagram.com/shivanaik.it/
+    name: Instagram
+  - icon: fontawesome/brands/github
+    link: https://github.com/shivaops
+    name: GitHub

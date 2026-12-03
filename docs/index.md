@@ -1,46 +1,7 @@
-<section class="portfolio-hero">
-  <div class="portfolio-eyebrow">SOFTWARE DEVELOPMENT · DEVOPS · AI</div>
-  <h1>Real Projects.<br><span>Practical Learning.</span></h1>
-  <p>Welcome to ShivaOps AI — a showcase of hands-on projects where enterprise software experience meets modern engineering, automation, and AI-assisted development.</p>
-  <div class="portfolio-actions">
-    <a class="portfolio-button primary" href="#featured-projects">Explore projects ↓</a>
-    <a class="portfolio-button secondary" href="https://www.youtube.com/@ShivaOps-AI" target="_blank" rel="noopener noreferrer">ShivaOps YouTube ↗</a>
-  </div>
-</section>
+<section class="new-hero"><img class="brand-banner" src="assets/images/shivaops-banner.webp" alt="ShivaOps-AI — Learn. Build. Innovate. Share."><div class="intro"><h1>Real Projects. Practical Learning.</h1><p>Discover the possibilities of AI through real-world projects, practical demonstrations, intelligent automation and innovative applications.</p><a class="portfolio-button primary" href="#featured-projects">Explore Projects ↓</a></div></section>
 
-<section class="portfolio-projects" id="featured-projects">
-  <div class="portfolio-eyebrow">MY WORK</div>
-  <h2>Featured Projects</h2>
-  <p class="portfolio-lead">A quick introduction to each project. Watch the videos for the complete walkthroughs and demonstrations.</p>
-  <div class="portfolio-grid">
-    <a class="portfolio-card" href="https://www.youtube.com/playlist?list=PLYkaOC9kXnifZLmJb9NehgmZYqmCEaiQ6" target="_blank" rel="noopener noreferrer" aria-label="Watch Smart Trip project video series on YouTube">
-      <div class="portfolio-thumb trip">
-        <img src="assets/images/smarttrip-logo.png" alt="Smart Trip project artwork" loading="lazy">
-      </div>
-      <div class="portfolio-card-body">
-        <h3>Smart Trip</h3>
-        <p>An AI-assisted airline booking simulator covering flight search, traveler details, booking, simulated payments, and itineraries.</p>
-        <span class="portfolio-watch">Watch the video series <span aria-hidden="true">↗</span></span>
-      </div>
-    </a>
-    <a class="portfolio-card" href="https://youtu.be/xB-PuEIRJpQ" target="_blank" rel="noopener noreferrer" aria-label="Open ShivaOps YouTube videos for the DevOps Lab">
-      <div class="portfolio-thumb lab">
-        <img src="assets/images/devops-lab-logo.png" alt="ShivaOps DevOps Lab project artwork" loading="lazy">
-      </div>
-      <div class="portfolio-card-body">
-        <h3>ShivaOps DevOps Lab</h3>
-        <p>A reproducible seven-VM Ubuntu environment built with Vagrant and VirtualBox, featuring Jenkins, Docker, Ansible, Kubernetes, NFS, Ingress, and MetalLB.</p>
-        <span class="portfolio-watch">Explore DevOps videos <span aria-hidden="true">↗</span></span>
-      </div>
-    </a>
-  </div>
-  <p class="portfolio-source">DevOps Lab source code: <a href="https://github.com/shivaops/devops-lab" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></p>
-</section>
+<section class="connect"><h2>Connect with ShivaOps-AI</h2><div class="socialgrid"><a class="social" href="https://www.youtube.com/@ShivaOps-AI" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24"><rect fill="#ff0033" height="16" rx="5" width="22" x="1" y="4"></rect><path d="M10 8l7 4-7 4z" fill="white"></path></svg><span>YouTube</span></a><a class="social" href="https://whatsapp.com/channel/0029Vb9VflGFi8xVI8TMNF0A" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="11" fill="#25d366" r="10"></circle><path d="M4 17l-2 6 7-3" fill="#25d366"></path><path d="M8 6c-5 3 4 13 9 9l-3-3-2 2-3-3 1-2z" fill="white"></path></svg><span>WhatsApp</span></a><a class="social" href="https://www.linkedin.com/in/shivaops/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24"><rect fill="#0a66c2" height="24" rx="3" width="24"></rect><text fill="white" font-family="Arial" font-size="19" font-weight="bold" x="3" y="19">in</text></svg><span>LinkedIn</span></a><a class="social" href="https://www.facebook.com/shiva.naik.9655/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="#1877f2" r="12"></circle><text fill="white" font-family="Arial" font-size="26" font-weight="bold" x="8" y="23">f</text></svg><span>Facebook</span></a><a class="social" href="https://www.instagram.com/shivanaik.it/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect fill="#c13584" height="22" rx="6" width="22" x="1" y="1"></rect><rect fill="none" height="14" rx="4" stroke="white" stroke-width="2" width="14" x="5" y="5"></rect><circle cx="12" cy="12" fill="none" r="3" stroke="white" stroke-width="2"></circle><circle cx="17" cy="7" fill="white" r="1"></circle></svg><span>Instagram</span></a><a class="social" href="https://github.com/shivaops" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0a12 12 0 0 0-4 23c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.2-3.3c-.1-.3-.5-1.6.2-3.3 0 0 1-.3 3.3 1.3a11 11 0 0 1 6 0C17.2 4.2 18.2 4.5 18.2 4.5c.7 1.7.3 3 .2 3.3a4.7 4.7 0 0 1 1.2 3.3c0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 0z" fill="#24292f"></path></svg><span>GitHub</span></a></div></section>
 
-<section class="portfolio-footer-promo">
-  <div>
-    <h2>Watch the full demonstrations</h2>
-    <p>Project details, implementation steps, and practical lessons are covered on the ShivaOps AI YouTube channel.</p>
-  </div>
-  <a class="portfolio-button primary" href="https://www.youtube.com/@ShivaOps-AI" target="_blank" rel="noopener noreferrer">Visit the channel ↗</a>
-</section>
+<section id="featured-projects" class="new-projects"><h2>Featured Projects</h2><p>Explore practical innovations, demonstrations and real-world applications.</p><div class="project-grid"><article class="project-tile"><a href="https://www.youtube.com/playlist?list=PLYkaOC9kXnifZLmJb9NehgmZYqmCEaiQ6" target="_blank" rel="noopener noreferrer" aria-label="Watch Smart Trip"><img src="assets/images/smarttrip-logo.png" alt="Smart Trip project artwork" loading="lazy"></a><div class="project-body"><h3>Smart Trip</h3><p>An AI-assisted airline booking simulator, from flight search to itinerary.</p><div class="project-links"><a class="project-link" href="https://www.youtube.com/playlist?list=PLYkaOC9kXnifZLmJb9NehgmZYqmCEaiQ6" target="_blank" rel="noopener noreferrer" aria-label="Watch"><svg aria-hidden="true" viewBox="0 0 24 24"><rect fill="#ff0033" height="16" rx="5" width="22" x="1" y="4"></rect><path d="M10 8l7 4-7 4z" fill="white"></path></svg><span>Watch</span></a><a class="project-link" href="https://github.com/shivaops/smart_trip_lab_demo" target="_blank" rel="noopener noreferrer" aria-label="Code"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0a12 12 0 0 0-4 23c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.2-3.3c-.1-.3-.5-1.6.2-3.3 0 0 1-.3 3.3 1.3a11 11 0 0 1 6 0C17.2 4.2 18.2 4.5 18.2 4.5c.7 1.7.3 3 .2 3.3a4.7 4.7 0 0 1 1.2 3.3c0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 0z" fill="#24292f"></path></svg><span>Code</span></a></div></div></article><article class="project-tile"><a href="https://youtu.be/xB-PuEIRJpQ" target="_blank" rel="noopener noreferrer" aria-label="Watch ShivaOps DevOps Lab"><img src="assets/images/devops-lab-logo.png" alt="ShivaOps DevOps Lab project artwork" loading="lazy"></a><div class="project-body"><h3>ShivaOps DevOps Lab</h3><p>A hands-on learning lab for infrastructure and automation.</p><div class="project-links"><a class="project-link" href="https://youtu.be/xB-PuEIRJpQ" target="_blank" rel="noopener noreferrer" aria-label="Watch"><svg aria-hidden="true" viewBox="0 0 24 24"><rect fill="#ff0033" height="16" rx="5" width="22" x="1" y="4"></rect><path d="M10 8l7 4-7 4z" fill="white"></path></svg><span>Watch</span></a><a class="project-link" href="https://github.com/shivaops/devops-lab" target="_blank" rel="noopener noreferrer" aria-label="Code"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0a12 12 0 0 0-4 23c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.2-3.3c-.1-.3-.5-1.6.2-3.3 0 0 1-.3 3.3 1.3a11 11 0 0 1 6 0C17.2 4.2 18.2 4.5 18.2 4.5c.7 1.7.3 3 .2 3.3a4.7 4.7 0 0 1 1.2 3.3c0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 0z" fill="#24292f"></path></svg><span>Code</span></a></div></div></article><article class="project-tile"><a href="https://youtu.be/p5e0yRJbdVw" target="_blank" rel="noopener noreferrer" aria-label="Watch The AI Consultant"><img src="assets/images/thumnail-ai-consultant-2.png" alt="The AI Consultant film thumbnail" loading="lazy"></a><div class="project-body"><h3>The AI Consultant</h3><p>A short film exploring AI, innovation and human expertise.</p><div class="project-links"><a class="project-link" href="https://youtu.be/p5e0yRJbdVw" target="_blank" rel="noopener noreferrer" aria-label="Watch"><svg aria-hidden="true" viewBox="0 0 24 24"><rect fill="#ff0033" height="16" rx="5" width="22" x="1" y="4"></rect><path d="M10 8l7 4-7 4z" fill="white"></path></svg><span>Watch</span></a></div></div></article></div></section>
+
+<section class="new-promo"><h2>Watch the full demonstrations</h2><p>Project details, implementation steps and practical lessons are covered on the ShivaOps AI YouTube channel.</p><a class="portfolio-button primary" href="https://www.youtube.com/@ShivaOps-AI" target="_blank" rel="noopener noreferrer">Visit YouTube Channel ↗</a></section>

@@ -1,0 +1,8 @@
+THE AI CONSULTANT — FINAL HOME PAGE CARD
+
+Third featured card displays supplied thumbnail docs/assets/images/thumnail-ai-consultant-2.png.
+Card opens https://youtu.be/p5e0yRJbdVw directly in a new tab.
+No separate film page or embedded player. Existing Smart Trip, DevOps Lab, About Me and other assets preserved.
+
+To preview: mkdocs serve
+To deploy: mkdocs gh-deploy
