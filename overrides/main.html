@@ -1,0 +1,34 @@
+﻿{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+
+  {% if page and page.is_homepage %}
+
+  <meta property="og:type" content="website">
+
+  <meta property="og:site_name" content="ShivaOps-AI">
+
+  <meta property="og:title" content="ShivaOps-AI — Projects &amp; Portfolio">
+
+  <meta property="og:description" content="Learn. Build. Innovate. Share. Explore AI, Oracle, DevOps, Cloud and Automation projects.">
+
+  <meta property="og:url" content="https://shivaops.github.io/">
+
+  <meta property="og:image" content="https://shivaops.github.io/assets/images/shivaops-social-preview.jpg">
+
+  <meta property="og:image:type" content="image/jpeg">
+
+  <meta property="og:image:alt" content="ShivaOps-AI — Learn. Build. Innovate. Share.">
+
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="twitter:title" content="ShivaOps-AI — Projects &amp; Portfolio">
+
+  <meta name="twitter:description" content="Learn. Build. Innovate. Share. Explore our practical AI and technology projects.">
+
+  <meta name="twitter:image" content="https://shivaops.github.io/assets/images/shivaops-social-preview.jpg">
+
+  {% endif %}
+
+{% endblock %}
